@@ -1,0 +1,35 @@
+# 编译生成的目标文件
+*.o
+*.obj
+
+# 可执行文件
+vmlinux
+uapp
+uapp.bin
+uapp.elf
+
+# 汇编和符号文件
+*.asm
+System.map
+
+# 磁盘镜像
+*.img
+!rootfs.img
+
+# 压缩文件
+*.zip
+
+# 编辑器和 IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# 调试文件
+*.dSYM/
+
